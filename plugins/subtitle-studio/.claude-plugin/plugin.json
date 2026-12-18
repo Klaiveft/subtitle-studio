@@ -1,0 +1,10 @@
+{
+  "name": "subtitle-studio",
+  "version": "1.0.0",
+  "description": "Fix OCR errors in downloaded anime/TV subtitles, drop OP/ED lyrics, translate a whole season mono or bilingual, merge two languages",
+  "author": { "name": "Pierre Bourgery", "url": "https://github.com/Klaiveft" },
+  "homepage": "https://github.com/Klaiveft/subtitle-studio",
+  "repository": "https://github.com/Klaiveft/subtitle-studio",
+  "license": "MIT",
+  "keywords": ["subtitles", "srt", "anime", "translation", "bilingual", "ocr"]
+}

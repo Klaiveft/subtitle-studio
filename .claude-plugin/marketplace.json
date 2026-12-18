@@ -1,0 +1,12 @@
+{
+  "name": "klaiveft-subtitle-studio",
+  "description": "Subtitle tools for anime and TV: OCR repair for DVD rips, lyrics removal, bilingual translation and merging",
+  "owner": { "name": "Pierre Bourgery", "url": "https://github.com/Klaiveft" },
+  "plugins": [
+    {
+      "name": "subtitle-studio",
+      "source": "./plugins/subtitle-studio",
+      "description": "Fix OCR errors in downloaded anime/TV subtitles, drop OP/ED lyrics, translate a whole season mono or bilingual, merge two languages"
+    }
+  ]
+}
